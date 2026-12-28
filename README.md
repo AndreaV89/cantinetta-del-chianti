@@ -152,4 +152,4 @@ Configurati in `next.config.ts`:
 
 ## Sviluppato da
 
-[Andrea Vannetti](https://andreavannetti.dev) — Sviluppatore web freelance
+[Andrea Vannetti](https://www.andreavannetti.dev/) — Sviluppatore web freelance

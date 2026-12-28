@@ -286,7 +286,7 @@ export default async function Footer() {
             {t("credit")}{" "}
             <Typography
               component="a"
-              href="https://andreavannetti.dev"
+              href="https://www.andreavannetti.dev/"
               target="_blank"
               sx={{
                 color: "rgba(196, 168, 130, 0.6)",
